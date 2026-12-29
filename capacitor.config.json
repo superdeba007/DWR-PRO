@@ -1,0 +1,6 @@
+{
+  "appId": "com.dkbarik.dwrpro",
+  "appName": "DWR-PRO",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

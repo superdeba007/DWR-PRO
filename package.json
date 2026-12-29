@@ -1,0 +1,9 @@
+{
+  "name": "dwr-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DWR-PRO Android wrapper",
+  "scripts": {"build": "echo Web app ready"},
+  "dependencies": {"@capacitor/android": "6.1.2", "@capacitor/core": "6.1.2"},
+  "devDependencies": {"@capacitor/cli": "6.1.2"}
+}
